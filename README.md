@@ -23,3 +23,8 @@ streamlit run app.py
 1. Push this folder (including `app.py`, `requirements.txt`, `feature_columns.json`, `credit_risk_model.pkl`, and `credit_risk_scaler.pkl`) to a GitHub repository.
 2. Go to [share.streamlit.io](https://share.streamlit.io/), click **New app**, select your repository/branch, and set the main file path to `app.py`.
 3. Click **Deploy**.
+
+
+## 🚀 Live Demo
+
+[Launch Credit Risk Prediction](https://credit-risk-g9smrvjdnq8eewaqckkg9c.streamlit.app/)
