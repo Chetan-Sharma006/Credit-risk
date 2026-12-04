@@ -36,17 +36,21 @@ The model is trained on the **Credit Risk Dataset** (`32,581` records and `12` f
    - **Encoding & Scaling:** Applied `LabelEncoder` to categorical features and `StandardScaler` for distance- and gradient-based models (`LogisticRegression`, `KNeighborsClassifier`)[cite: 1].
 3. **Model Training & Evaluation:**
    - Split data into training and testing sets using `train_test_split`[cite: 1].
-   - Evaluated classifiers using **Accuracy**, **Precision**, **Recall**, **F1-Score**, **ROC-AUC**, and **Confusion Matrices**[cite: 1].
+   - Evaluated five classifiers using **Accuracy**, **Precision**, **Recall**, and **F1-Score**[cite: 1, 2].
 
 ---
 
-## 🤖 Models Evaluated
+## 📈 Model Benchmark Results
 
-- **XGBoost Classifier** (`XGBClassifier`)
-- **Random Forest Classifier** (`RandomForestClassifier`)
-- **Decision Tree Classifier** (`DecisionTreeClassifier`)
-- **K-Nearest Neighbors** (`KNeighborsClassifier`)
-- **Logistic Regression** (`LogisticRegression`)[cite: 1]
+| Model | Accuracy | Precision | Recall | F1 Score |
+| :--- | :---: | :---: | :---: | :---: |
+| **XGBoost** | **93.77%** | **96.51%** | **74.19%** | **83.89%** |
+| Random Forest | 93.04% | 96.54% | 70.73% | 81.64% |
+| Decision Tree | 88.86% | 73.36% | 77.08% | 75.17% |
+| KNN | 87.25% | 77.18% | 59.17% | 66.99% |
+| Logistic Regression | 84.58% | 72.77% | 47.11% | 57.19% |[cite: 2]
+
+> **Key Takeaway:** **XGBoost** achieved the highest overall performance with **93.77% accuracy** and an **83.89% F1-score**, maintaining **96.51% precision** while capturing **74.19%** of default cases[cite: 2].
 
 ---
 
@@ -56,7 +60,9 @@ The model is trained on the **Credit Risk Dataset** (`32,581` records and `12` f
 ├── Credit_risk_detection.ipynb   # Main EDA, preprocessing, and model training notebook
 ├── credit_risk_dataset.csv       # Raw dataset
 └── README.md                     # Project documentation
-    
+
+
+
 ## 🚀 Live Demo
 
 [Launch Credit Risk Prediction](https://credit-risk-g9smrvjdnq8eewaqckkg9c.streamlit.app/)
