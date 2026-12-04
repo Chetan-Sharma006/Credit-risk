@@ -54,6 +54,10 @@ The model is trained on the **Credit Risk Dataset** (`32,581` records and `12` f
 
 ---
 
+## 🚀 Live Demo
+
+[Launch Credit Risk Prediction](https://credit-risk-g9smrvjdnq8eewaqckkg9c.streamlit.app/)
+
 ## 📁 Repository Structure
 
 ```text
@@ -63,6 +67,3 @@ The model is trained on the **Credit Risk Dataset** (`32,581` records and `12` f
 
 
 
-## 🚀 Live Demo
-
-[Launch Credit Risk Prediction](https://credit-risk-g9smrvjdnq8eewaqckkg9c.streamlit.app/)
